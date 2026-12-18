@@ -6,7 +6,8 @@
 
 ## 一、App Icon 专属方案（1:1 桌面图标 · 最新）
 
-- **Neo-02 三列「东木」寓意配色专题（最新·未覆盖旧图）**：[`neo02-east-tree/neo02-tree-board.png`](./neo02-east-tree/neo02-tree-board.png)（第三列上半段渲染为协调绿叶树冠、下半段承接暖木树干，含晴空青翠 / 东晨春芽 / 深空松绿 / 2:1 树形比例 / 夜览炭黑 / 暖纸 6 套配色）
+- **Neo-02 三列 · 纯净蓝绿配色专题（零棕黄 · 最新）**：[`neo02-blue-green/neo02-blue-green-board.png`](./neo02-blue-green/neo02-blue-green-board.png)（严守晴空蓝 + 淡蓝 + 参考图最深绿 `#209040 → #14802C`，彻底去掉棕色与黄色）
+- **Neo-02 三列「东木」寓意配色专题（含深绿与木干对比）**：[`neo02-east-tree/neo02-deep-green-board.png`](./neo02-east-tree/neo02-deep-green-board.png) / [`neo02-tree-board.png`](./neo02-east-tree/neo02-tree-board.png)
 - **Neo-02 精准进化：原汁原味现代竖柱 + 蒙古文肚子（гэдэс）与牙（шүд）**：[`neo02-mongol/neo02-mongol-board.png`](./neo02-mongol/neo02-mongol-board.png)（保留 Neo-02 先锋现代感，仅以极简双牙+双圆肚点睛蒙古文书写系统）
 - **Neo-02 × 正统传统蒙古文真词 `ᠵᠡᠭᠦᠨ ᠮᠣᠳᠤ`**：[`mongol-v2/mongol-v2-board.png`](./mongol-v2/mongol-v2-board.png)
 - **2025–2026 前沿创意审美专题（完全跳出文字限制）**：[`contemporary/contemporary-board.png`](./contemporary/contemporary-board.png)（6 套纯剪影/负空间双关/反 AI 温润编辑风，与 Notion / Linear / Apple Books 真机同框实测）

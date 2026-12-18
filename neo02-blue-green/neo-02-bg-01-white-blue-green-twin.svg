@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg1_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FA"/>
+    </linearGradient>
+    <linearGradient id="bg1_blue" x1="224" y1="184" x2="578" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3696EC"/>
+      <stop offset="100%" stop-color="#1372D2"/>
+    </linearGradient>
+    <linearGradient id="bg1_dgreen" x1="668" y1="184" x2="800" y2="682" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#209040"/>
+      <stop offset="100%" stop-color="#14802C"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg1_bg)"/>
+  <g>
+    <!-- Column 1 (Sky Blue + Soft Light Blue) -->
+    <path d="M 224 248 L 356 184 V 544 L 224 608 Z" fill="url(#bg1_blue)"/>
+    <path d="M 224 672 L 356 608 V 776 L 224 840 Z" fill="url(#bg1_blue)" opacity="0.34"/>
+    <!-- Column 2 (Soft Light Blue + Sky Blue) -->
+    <path d="M 446 248 L 578 184 V 330 L 446 394 Z" fill="url(#bg1_blue)" opacity="0.42"/>
+    <path d="M 446 458 L 578 394 V 776 L 446 840 Z" fill="url(#bg1_blue)"/>
+    <!-- Column 3 (East / Pure Green & Blue Harmony) -->
+    <path d="M 668 248 L 800 184 V 618 L 668 682 Z" fill="url(#bg1_dgreen)"/>
+    <path d="M 668 746 L 800 682 V 776 L 668 840 Z" fill="url(#bg1_dgreen)" opacity="0.34"/>
+  </g>
+</svg>

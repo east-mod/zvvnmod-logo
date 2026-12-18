@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#42A6FF"/>
+      <stop offset="100%" stop-color="#1278E6"/>
+    </linearGradient>
+    <linearGradient id="bg4_dgreen" x1="668" y1="184" x2="800" y2="682" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#209040"/>
+      <stop offset="100%" stop-color="#14802C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg4_bg)"/>
+  <g fill="#FFFFFF">
+    <!-- Column 1 -->
+    <path d="M 224 248 L 356 184 V 544 L 224 608 Z"/>
+    <path d="M 224 672 L 356 608 V 776 L 224 840 Z" opacity="0.46"/>
+    <!-- Column 2 -->
+    <path d="M 446 248 L 578 184 V 330 L 446 394 Z" opacity="0.56"/>
+    <path d="M 446 458 L 578 394 V 776 L 446 840 Z"/>
+    <!-- Column 3: Deep Steppe Green + Crisp Translucent White/Light-Blue bottom -->
+    <path d="M 668 248 L 800 184 V 618 L 668 682 Z" fill="url(#bg4_dgreen)"/>
+    <path d="M 668 746 L 800 682 V 776 L 668 840 Z" opacity="0.46"/>
+  </g>
+</svg>
