@@ -91,12 +91,9 @@ def build_neo_01():
 #   - The 4 columns' diagonal negative-space flow subtly traces an ascending East horizon!
 # =============================================================================
 def build_neo_02():
-    # 4 stately vertical script spines on rich matte warm-white OR vibrant Tengri Blue!
-    # Let's make Neo 02 in crisp luminous Tengri Blue (#0C84FA -> #005FD4) with pure white
-    # calligraphic columns + 1 luminous warm-amber reed-pen diamond dot!
-    # Column x positions: 204, 374, 544, 714 (width 106 each, gap 64 — exact Swiss grid!)
-    # Each column has authentic Mongolian reed-pen 28° oblique top/bottom cuts and rhythmic
-    # calligraphic teeth/splits (suggesting vertical words, book spines & sound bars!)
+    # 3 bold, mathematically dead-centered vertical columns on luminous Tengri Blue:
+    # Col 1: x=224..356 (w=132), Col 2: x=446..578 (w=132, center=512), Col 3: x=668..800 (w=132)
+    # Margins: 224 left, 224 right; 184 top, 184 bottom. Exact 26° reed-pen bevel (slant=64).
     return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
   <defs>
     <linearGradient id="n2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
@@ -110,24 +107,19 @@ def build_neo_02():
   </defs>
   <rect width="1024" height="1024" fill="url(#n2_bg)"/>
 
-  <!-- 4 Rhythmic Vertical Mongolian-Script Columns (Book Spines × Vertical Text × Audiobook Wave) -->
+  <!-- 3 Rhythmic Vertical Mongolian-Script Columns (Book Spines × Vertical Text × Audiobook Wave) -->
   <g fill="#FFFFFF">
-    <!-- Column 1 (leftmost): tall grounded spine + short lower word segment -->
-    <path d="M 208 232 L 306 184 V 592 L 208 640 Z"/>
-    <path d="M 208 696 L 306 648 V 792 L 208 840 Z" opacity="0.58"/>
+    <!-- Column 1 (Left, x=224..356): tall grounded spine + short translucent lower segment -->
+    <path d="M 224 248 L 356 184 V 544 L 224 608 Z"/>
+    <path d="M 224 672 L 356 608 V 776 L 224 840 Z" opacity="0.56"/>
 
-    <!-- Column 2: upper crown segment + long flowing central spine -->
-    <path d="M 376 232 L 474 184 V 338 L 376 386 Z" opacity="0.72"/>
-    <path d="M 376 442 L 474 394 V 792 L 376 840 Z"/>
+    <!-- Column 2 (Center, x=446..578): upper crown segment + long flowing central spine -->
+    <path d="M 446 248 L 578 184 V 330 L 446 394 Z" opacity="0.70"/>
+    <path d="M 446 458 L 578 394 V 776 L 446 840 Z"/>
 
-    <!-- Column 3: poised central tall spine (longest rhythm) -->
-    <path d="M 544 232 L 642 184 V 668 L 544 716 Z"/>
-    <!-- Warm amber calligraphic `tseg` / bookmark accent at bottom of Column 3 -->
-    <path d="M 544 770 L 642 722 V 792 L 544 840 Z" fill="url(#n2_dot)"/>
-
-    <!-- Column 4 (easternmost): airy ascending dual-segment finishing on right -->
-    <path d="M 712 232 L 810 184 V 480 L 712 528 Z"/>
-    <path d="M 712 584 L 810 536 V 692 L 712 740 Z" opacity="0.62"/>
+    <!-- Column 3 (Right, x=668..800): poised tall spine + warm amber finishing bookmark/tseg accent -->
+    <path d="M 668 248 L 800 184 V 618 L 668 682 Z"/>
+    <path d="M 668 746 L 800 682 V 776 L 668 840 Z" fill="url(#n2_dot)"/>
   </g>
 </svg>'''
 
@@ -324,7 +316,7 @@ concepts = [
     (
         "neo-02-vertical-script",
         "Neo 02 / 竖卷流光 · Mongolian Vertical Columns",
-        "【文化现代转译 × 几何韵律】Linear / Teenage Engineering 级先锋感：用 4 列带蒙古芦苇笔切角的现代竖脊柱，同时隐喻「传统蒙文竖排 + 书脊 + 有声书声波」，零文字堆砌。",
+        "【文化现代转译 × 几何韵律】Linear / Teenage Engineering 级先锋感：用 3 列带蒙古芦苇笔切角的现代竖脊柱，同时隐喻「传统蒙文竖排 + 书脊 + 有声书声波」，极简大气、零文字堆砌。",
         build_neo_02(),
     ),
     (
