@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="t2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#0060DC"/>
+    </linearGradient>
+    <linearGradient id="t2_leaf" x1="668" y1="184" x2="800" y2="682" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A4F282"/>
+      <stop offset="100%" stop-color="#49CC6D"/>
+    </linearGradient>
+    <linearGradient id="t2_trunk" x1="668" y1="682" x2="800" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2A04E"/>
+      <stop offset="100%" stop-color="#CE7424"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#t2_bg)"/>
+
+  <!-- 3 Rhythmic Vertical Columns: Col 1–2 (White Script) + Col 3 (East Tree: Leaf Canopy + Wood Trunk) -->
+  <g fill="#FFFFFF">
+    <!-- Column 1 (Left, x=224..356) -->
+    <path d="M 224 248 L 356 184 V 544 L 224 608 Z"/>
+    <path d="M 224 672 L 356 608 V 776 L 224 840 Z" opacity="0.56"/>
+
+    <!-- Column 2 (Center, x=446..578) -->
+    <path d="M 446 248 L 578 184 V 330 L 446 394 Z" opacity="0.70"/>
+    <path d="M 446 458 L 578 394 V 776 L 446 840 Z"/>
+
+    <!-- Column 3 (East / Right, x=668..800): Leaf Canopy (top) + Wood Trunk (bottom) -->
+    <path d="M 668 248 L 800 184 V 618 L 668 682 Z" fill="url(#t2_leaf)"/>
+    <path d="M 668 746 L 800 682 V 776 L 668 840 Z" fill="url(#t2_trunk)"/>
+  </g>
+</svg>
