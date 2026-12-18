@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="m6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FA"/>
+    </linearGradient>
+    <linearGradient id="m6_blue" x1="224" y1="184" x2="800" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3696EC"/>
+      <stop offset="100%" stop-color="#1372D2"/>
+    </linearGradient>
+    <linearGradient id="m6_dgreen" x1="224" y1="184" x2="800" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#209040"/>
+      <stop offset="100%" stop-color="#14802C"/>
+    </linearGradient>
+    <linearGradient id="m6_teal" x1="446" y1="184" x2="578" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#199B93"/>
+      <stop offset="100%" stop-color="#0E768A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#m6_bg)"/>
+  <g>
+    <!-- Column 1 (Left, x=224..356) -->
+    <path d="M 224 248 L 356 184 V 618 L 224 682 Z" fill="url(#m6_dgreen)" opacity="1"/>
+    <path d="M 224 746 L 356 682 V 776 L 224 840 Z" fill="url(#m6_dgreen)" opacity="0.34"/>
+    <!-- Column 2 (Center, x=446..578) -->
+    <path d="M 446 248 L 578 184 V 330 L 446 394 Z" fill="url(#m6_teal)" opacity="0.42"/>
+    <path d="M 446 458 L 578 394 V 776 L 446 840 Z" fill="url(#m6_teal)" opacity="1"/>
+    <!-- Column 3 (Right, x=668..800) -->
+    <path d="M 668 248 L 800 184 V 544 L 668 608 Z" fill="url(#m6_blue)" opacity="1"/>
+    <path d="M 668 672 L 800 608 V 776 L 668 840 Z" fill="url(#m6_blue)" opacity="0.34"/>
+  </g>
+</svg>

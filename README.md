@@ -6,7 +6,8 @@
 
 ## 一、App Icon 专属方案（1:1 桌面图标 · 最新）
 
-- **Neo-02 三列 · 纯净蓝绿配色专题（零棕黄 · 最新）**：[`neo02-blue-green/neo02-blue-green-board.png`](./neo02-blue-green/neo02-blue-green-board.png)（严守晴空蓝 + 淡蓝 + 参考图最深绿 `#209040 → #14802C`，彻底去掉棕色与黄色）
+- **Neo-02 纯白底 · 左绿对调 & 蓝绿混搭惊喜专题（最新）**：[`neo02-white-mix/neo02-white-mix-board.png`](./neo02-white-mix/neo02-white-mix-board.png)（包含左绿右蓝对调版 + 蓝绿交织 / 绿入蓝天 / 蓝天绿地 / 蓝映中绿 / 绿→青→蓝三阶光谱共 6 套纯白底方案）
+- **Neo-02 三列 · 纯净蓝绿配色专题（零棕黄）**：[`neo02-blue-green/neo02-blue-green-board.png`](./neo02-blue-green/neo02-blue-green-board.png)（严守晴空蓝 + 淡蓝 + 参考图最深绿 `#209040 → #14802C`，彻底去掉棕色与黄色）
 - **Neo-02 三列「东木」寓意配色专题（含深绿与木干对比）**：[`neo02-east-tree/neo02-deep-green-board.png`](./neo02-east-tree/neo02-deep-green-board.png) / [`neo02-tree-board.png`](./neo02-east-tree/neo02-tree-board.png)
 - **Neo-02 精准进化：原汁原味现代竖柱 + 蒙古文肚子（гэдэс）与牙（шүд）**：[`neo02-mongol/neo02-mongol-board.png`](./neo02-mongol/neo02-mongol-board.png)（保留 Neo-02 先锋现代感，仅以极简双牙+双圆肚点睛蒙古文书写系统）
 - **Neo-02 × 正统传统蒙古文真词 `ᠵᠡᠭᠦᠨ ᠮᠣᠳᠤ`**：[`mongol-v2/mongol-v2-board.png`](./mongol-v2/mongol-v2-board.png)
