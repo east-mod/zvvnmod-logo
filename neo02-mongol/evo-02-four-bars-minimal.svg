@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg>

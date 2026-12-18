@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="n4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191D26"/>
+      <stop offset="100%" stop-color="#0E1117"/>
+    </linearGradient>
+    <linearGradient id="n4_w" x1="180" y1="260" x2="480" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D7E2F2"/>
+    </linearGradient>
+    <linearGradient id="n4_b" x1="360" y1="260" x2="840" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3BA4FF"/>
+      <stop offset="100%" stop-color="#006CE6"/>
+    </linearGradient>
+    <linearGradient id="n4_a" x1="650" y1="260" x2="840" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6A94F"/>
+      <stop offset="100%" stop-color="#DC7E24"/>
+    </linearGradient>
+    <filter id="n4_sh" x="100" y="210" width="824" height="620" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#n4_bg)"/>
+
+  <g filter="url(#n4_sh)">
+    <!-- First `V` (Left): clearly separated from second `V` (60px central valley so ZERO `W` illusion!) -->
+    <!-- Downstroke 1 (x: 138..354) -->
+    <path d="M 138 278 H 248 L 352 746 H 248 L 138 278 Z" fill="url(#n4_w)"/>
+    <!-- Upstroke 1 (x: 334..478) -->
+    <path d="M 388 278 H 480 L 386 648 L 340 458 Z" fill="url(#n4_b)"/>
+
+    <!-- Second `V` (Right): symmetrical crisp twin fold (starts at x=544 -> 64px clean center channel!) -->
+    <!-- Downstroke 2 -->
+    <path d="M 544 278 H 654 L 758 746 H 654 L 544 278 Z" fill="url(#n4_w)"/>
+    <!-- Upstroke 2 (warm amber note-page fold!) -->
+    <path d="M 794 278 H 886 L 792 648 L 746 458 Z" fill="url(#n4_a)"/>
+  </g>
+</svg>

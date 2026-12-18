@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <g transform="translate(-22.2, -4.4) scale(0.52)" fill="currentColor" fill-rule="evenodd">
+    <path d="M 53.5 40 H 67.7 L 82.7 100 H 70.7 Z"/>
+    <path d="M 89.1 40 H 101.5 L 85.63 94.11 L 79.92 71.29 Z" class="brand-accent"/>
+    <path d="M 107 40 H 121.2 L 136.2 100 H 124.2 Z"/>
+    <path d="M 142.6 40 H 155 L 139.13 94.11 L 133.42 71.29 Z" class="brand-accent"/>
+  </g>
+</svg>

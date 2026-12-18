@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="v4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1791FF"/>
+      <stop offset="100%" stop-color="#005ED9"/>
+    </linearGradient>
+    <linearGradient id="v4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC26C"/>
+      <stop offset="100%" stop-color="#E68320"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#v4_bg)"/>
+
+  <!-- Central Vertical Spine Pillar (нуруу) — pure neo-02 geometric axis with reed-cut ends -->
+  <path d="M 464 172 L 542 134 V 660 L 464 698 Z" fill="#FFFFFF"/>
+
+  <!-- Left Kinetic Teeth (`ᠵ` crown + `ᠡ` tooth + `ᠦ` tooth) — detached by razor-crisp 26px light slit! -->
+  <!-- Top `ᠵ` horn -->
+  <path d="M 272 254 L 436 180 V 256 L 296 320 Z" fill="#FFFFFF"/>
+  <!-- Mid `ᠡ` tooth -->
+  <path d="M 284 388 L 436 320 V 396 L 308 454 Z" fill="#FFFFFF" opacity="0.82"/>
+  <!-- Lower `ᠦ` tooth -->
+  <path d="M 296 558 L 436 494 V 570 L 320 622 Z" fill="#FFFFFF" opacity="0.82"/>
+
+  <!-- Right Kinetic `ᠭ` Bow (нум) — detached crisp C-arch bowing gracefully right of the spine! -->
+  <path d="M 568 320 H 618 C 722 320, 774 378, 774 456 C 774 534, 722 592, 618 592 H 568 V 516 H 614 C 670 516, 696 492, 696 456 C 696 420, 670 396, 614 396 H 568 Z" fill="#FFFFFF"/>
+
+  <!-- Dramatic Detached Sweeping Final Tail (`ᠨ` орхиц) slashing boldly down-right in warm amber! -->
+  <path d="M 326 696 L 444 646 L 764 796 L 716 868 L 326 696 Z" fill="url(#v4_amb)"/>
+</svg>

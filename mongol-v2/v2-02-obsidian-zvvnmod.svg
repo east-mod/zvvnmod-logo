@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="v2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191F2C"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="v2_blue" x1="520" y1="160" x2="860" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#42AAFF"/>
+      <stop offset="100%" stop-color="#0072F0"/>
+    </linearGradient>
+    <linearGradient id="v2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE64"/>
+      <stop offset="100%" stop-color="#E48120"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#v2_bg)"/>
+  <g fill="#FFFFFF">
+    <g transform="translate(152, 166) scale(1.02)">
+      <!-- Vertical Spine (нуруу) from top crown down into bow & lower tooth -->
+      <path d="M 122 18 L 184 0 V 214 H 122 Z"/>
+      <!-- Top `ᠵ` crown horn (slanted up-left entry into spine top) -->
+      <path d="M 18 74 L 184 0 V 66 L 38 130 Z"/>
+      <!-- `ᠡ` crisp left-facing tooth (parallel Mongolian reed angle!) -->
+      <path d="M 24 196 L 146 144 V 208 L 44 252 Z"/>
+      <!-- Iconic `ᠭ` RIGHTWARD curved bow (нум): sweeps smoothly right out to x=292 and returns cleanly to spine! -->
+      <path d="M 122 198 H 184 C 266 198, 304 242, 304 304 C 304 366, 266 410, 184 410 H 122 V 348 H 182 C 224 348, 242 330, 242 304 C 242 278, 224 260, 182 260 H 122 Z"/>
+      <!-- Lower spine & `ᠦ` left tooth -->
+      <path d="M 122 348 H 184 V 490 H 122 Z"/>
+      <path d="M 28 456 L 148 404 V 468 L 48 512 Z"/>
+      <!-- Dramatic authentic `ᠨ` final tail: sweeps cleanly from spine down-left then slashes boldly down-right! -->
+      <path d="M 184 472 L 106 534 L 298 630 L 254 684 L 26 566 C 14 559, 12 542, 22 532 L 122 446 Z"/>
+    </g>
+  </g>
+  <g fill="url(#v2_blue)">
+    <g transform="translate(522, 166) scale(1.02)">
+      <!-- Iconic initial `ᠮ` crown: top-left slant onto spine + crisp RIGHTWARD `m` hook! -->
+      <path d="M 122 0 L 184 18 V 118 H 122 Z" fill="url(#v2_amb)"/>
+      <path d="M 156 58 L 280 28 L 296 86 L 166 118 Z" fill="url(#v2_amb)"/>
+      <!-- Main vertical spine connecting `ᠮ` -> `ᠣ` -> `ᠳ` -> `ᠤ` -->
+      <path d="M 122 96 H 184 V 536 H 122 Z"/>
+      <!-- `ᠣ` upper-left belly loop (гэдэс): clean architectural left loop -->
+      <path fill-rule="evenodd" d="M 152 174 C 66 174, 24 214, 24 268 C 24 322, 66 362, 152 362 H 184 V 174 Z M 126 230 V 306 C 96 304, 82 290, 82 268 C 82 246, 96 232, 126 230 Z"/>
+      <!-- `ᠳ` lower-left round eye: slightly tighter, crisp Mongolian cadence -->
+      <path fill-rule="evenodd" d="M 152 384 C 72 384, 34 422, 34 470 C 34 518, 72 556, 152 556 H 184 V 384 Z M 126 438 V 502 C 102 500, 90 488, 90 470 C 90 452, 102 440, 126 438 Z"/>
+      <!-- Iconic `ᠤ` final bottom-sweeping loop (ᡳ): sweeps cleanly from spine under bottom & curves gracefully right! -->
+      <path d="M 184 518 V 554 C 184 590, 206 610, 242 610 C 266 610, 282 598, 294 576 L 340 612 C 316 654, 278 674, 232 674 C 154 674, 122 622, 122 554 V 518 Z"/>
+    </g>
+  </g>
+</svg>

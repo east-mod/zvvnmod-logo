@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg>

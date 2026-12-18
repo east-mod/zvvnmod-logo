@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="n3_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="n3_blue" x1="200" y1="200" x2="820" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#198EFF"/>
+      <stop offset="100%" stop-color="#005FD4"/>
+    </linearGradient>
+    <linearGradient id="n3_dark" x1="512" y1="200" x2="820" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2E4B"/>
+      <stop offset="100%" stop-color="#101D33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#n3_bg)"/>
+
+  <!-- Rising Eastern Sun (`zvvn` = East) — serene warm amber orb on upper right -->
+  <circle cx="742" cy="264" r="74" fill="#E88B30"/>
+
+  <!-- Grounded central Tree Trunk / Vertical Book Spine -->
+  <rect x="488" y="704" width="48" height="142" rx="14" fill="#16253E"/>
+
+  <!-- Tier 1 (Upper Crown): Clean architectural conifer/open-book chevron rising to a crisp apex -->
+  <path d="M 494 218 L 284 446 C 272 459, 281 480, 298 480 H 494 Z" fill="url(#n3_blue)"/>
+  <path d="M 530 218 L 740 446 C 752 459, 743 480, 726 480 H 530 Z" fill="url(#n3_dark)"/>
+
+  <!-- Tier 2 (Lower Open-Book Spread): Wider architectural tree tier & fanned book pages -->
+  <path d="M 494 434 L 204 714 C 192 726, 200 746, 218 746 H 494 Z" fill="url(#n3_dark)"/>
+  <path d="M 530 434 L 820 714 C 832 726, 824 746, 806 746 H 530 Z" fill="url(#n3_blue)"/>
+</svg>

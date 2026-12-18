@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="n2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#0060DC"/>
+    </linearGradient>
+    <linearGradient id="n2_dot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBA63"/>
+      <stop offset="100%" stop-color="#E88628"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#n2_bg)"/>
+
+  <!-- 4 Rhythmic Vertical Mongolian-Script Columns (Book Spines × Vertical Text × Audiobook Wave) -->
+  <g fill="#FFFFFF">
+    <!-- Column 1 (leftmost): tall grounded spine + short lower word segment -->
+    <path d="M 208 232 L 306 184 V 592 L 208 640 Z"/>
+    <path d="M 208 696 L 306 648 V 792 L 208 840 Z" opacity="0.58"/>
+
+    <!-- Column 2: upper crown segment + long flowing central spine -->
+    <path d="M 376 232 L 474 184 V 338 L 376 386 Z" opacity="0.72"/>
+    <path d="M 376 442 L 474 394 V 792 L 376 840 Z"/>
+
+    <!-- Column 3: poised central tall spine (longest rhythm) -->
+    <path d="M 544 232 L 642 184 V 668 L 544 716 Z"/>
+    <!-- Warm amber calligraphic `tseg` / bookmark accent at bottom of Column 3 -->
+    <path d="M 544 770 L 642 722 V 792 L 544 840 Z" fill="url(#n2_dot)"/>
+
+    <!-- Column 4 (easternmost): airy ascending dual-segment finishing on right -->
+    <path d="M 712 232 L 810 184 V 480 L 712 528 Z"/>
+    <path d="M 712 584 L 810 536 V 692 L 712 740 Z" opacity="0.62"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="g_e" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B1A19"/>
+      <stop offset="100%" stop-color="#121211"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#g_e)"/>
+  <rect x="108" y="108" width="808" height="808" rx="112" stroke="#DF8E38" stroke-width="22" opacity="0.94"/>
+  <g fill-rule="evenodd">
+    <g transform="translate(225.42, 132.04) scale(3.22)" fill="#FAF5EC">
+      <path d="M 0 28 H 38 V 37.33 L 14.2 91.4 H 38 V 102 H 0 V 92.67 L 23.8 38.6 H 0 Z"/><path d="M 43 28 H 55.4 L 62.5 65.41 L 69.6 28 H 82 L 67.96 102 H 57.04 Z"/><path d="M 87.5 28 H 99.9 L 107 65.41 L 114.1 28 H 126.5 L 112.46 102 H 101.54 Z"/><path d="M 137 28 H 149.4 V 27.87 A 20.5 20.5 0 0 1 178 46.7 V 102 H 165.6 V 46.7 A 8.1 8.1 0 0 0 149.4 46.7 V 102 H 137 Z"/>
+    </g>
+    <g transform="translate(233.63, 473.36) scale(3.22)" fill="#FAF5EC">
+      <path d="M 0 28 H 12.4 V 27.44 A 19.2 19.2 0 0 1 32.2 31.27 A 19.2 19.2 0 0 1 64.4 45.4 V 102 H 52 V 45.4 A 6.8 6.8 0 0 0 38.4 45.4 V 102 H 26 V 45.4 A 6.8 6.8 0 0 0 12.4 45.4 V 102 H 0 Z"/><path d="M 74.9 48.2 A 22 22 0 0 1 118.9 48.2 V 81.8 A 22 22 0 0 1 74.9 81.8 Z M 87.3 48.2 V 81.8 A 9.6 9.6 0 0 0 106.5 81.8 V 48.2 A 9.6 9.6 0 0 0 87.3 48.2 Z"/><path d="M 160.5 10.8 L 172.9 6 V 102 H 160.5 V 101.59 A 22 22 0 0 1 128.9 81.8 V 48.2 A 22 22 0 0 1 160.5 28.41 Z M 141.3 48.2 V 81.8 A 9.6 9.6 0 0 0 160.5 81.8 V 48.2 A 9.6 9.6 0 0 0 141.3 48.2 Z"/>
+    </g>
+  </g>
+  
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="n5_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13294B"/>
+      <stop offset="65%" stop-color="#0D1D38"/>
+      <stop offset="100%" stop-color="#081224"/>
+    </linearGradient>
+    <linearGradient id="n5_sun" x1="512" y1="216" x2="512" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2D6"/>
+      <stop offset="55%" stop-color="#F6B05A"/>
+      <stop offset="100%" stop-color="#DC7724"/>
+    </linearGradient>
+    <linearGradient id="n5_pgL" x1="136" y1="450" x2="512" y2="830" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A9DFF"/>
+      <stop offset="100%" stop-color="#0066E0"/>
+    </linearGradient>
+    <linearGradient id="n5_pgR" x1="512" y1="450" x2="888" y2="830" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#DCE4F0"/>
+    </linearGradient>
+    <clipPath id="n5_sunClip">
+      <rect x="0" y="0" width="1024" height="584"/>
+    </clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#n5_bg)"/>
+
+  <!-- Subtle serene radial morning glow behind horizon (restrained, architectural) -->
+  <circle cx="512" cy="460" r="320" fill="#F29E44" opacity="0.14"/>
+
+  <!-- Rising Eastern Sun Orb emerging cleanly above the open book valley -->
+  <g clip-path="url(#n5_sunClip)">
+    <circle cx="512" cy="436" r="196" fill="url(#n5_sun)"/>
+  </g>
+
+  <!-- Minimalist Architectural Open-Book Horizon cradling the rising sun -->
+  <!-- Left Page (Luminous Brand Blue) -->
+  <path d="M 148 474 C 272 478, 412 522, 512 604 V 836 C 412 754, 272 710, 148 706 C 128 705, 116 692, 116 672 V 506 C 116 486, 128 473, 148 474 Z" fill="url(#n5_pgL)"/>
+  <!-- Right Page (Warm Archival Cream Paper) -->
+  <path d="M 876 474 C 752 478, 612 522, 512 604 V 836 C 612 754, 752 710, 876 706 C 896 705, 908 692, 908 672 V 506 C 908 486, 896 473, 876 474 Z" fill="url(#n5_pgR)"/>
+  <!-- Subtle central vertical reading spine hairline -->
+  <rect x="510" y="604" width="4" height="232" fill="#0B1930" opacity="0.22"/>
+</svg>

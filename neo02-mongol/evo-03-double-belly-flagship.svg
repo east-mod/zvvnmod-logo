@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>zvvnmod — Neo-02 精准进化：原汁原味现代竖柱 + 蒙古文肚子与牙</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "PingFang SC", sans-serif;
+    background: #eff0ed;
+    color: #151619;
+    padding: 36px 34px 56px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top {
+    max-width: 1380px; margin: 0 auto 26px;
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 1px solid #d9dad4; padding-bottom: 16px;
+  }
+  .top h1 { font-size: 25px; font-weight: 650; letter-spacing: -0.025em; }
+  .top p { font-size: 13px; color: #646872; margin-top: 5px; }
+  .meta { font-size: 11px; color: #828691; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .grid {
+    max-width: 1380px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 22px;
+  }
+  .card {
+    background: #ffffff; border: 1px solid #e3e4de; border-radius: 18px;
+    padding: 22px 24px 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+  .head { margin-bottom: 18px; }
+  .title { font-size: 16px; font-weight: 650; letter-spacing: -0.01em; }
+  .desc { font-size: 12.4px; color: #656974; margin-top: 4px; line-height: 1.5; }
+
+  .row { display: grid; grid-template-columns: 166px 1fr; gap: 18px; align-items: center; }
+  .hero-col { display: flex; flex-direction: column; align-items: center; gap: 9px; }
+  .sq {
+    overflow: hidden; border-radius: 22.5%;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.14), 0 1px 3px rgba(0,0,0,0.08), inset 0 0 0 0.5px rgba(0,0,0,0.08);
+    flex-shrink: 0;
+  }
+  .sq svg, .circ svg { display: block; width: 100%; height: 100%; }
+  .hero-sq { width: 158px; height: 158px; }
+  .cap { font-size: 10.5px; color: #878c96; font-weight: 500; }
+
+  .right-col { display: flex; flex-direction: column; gap: 10px; }
+  .wall { border-radius: 14px; padding: 11px 14px 9px; position: relative; }
+  .lw { background: linear-gradient(135deg, #e9eff8 0%, #f5efe7 55%, #e8f2ec 100%); border: 1px solid #e1e5ed; }
+  .dw { background: linear-gradient(135deg, #141822 0%, #1b1725 55%, #10151d 100%); }
+  .wtag { position: absolute; top: 6px; right: 10px; font-size: 8.5px; font-weight: 700; opacity: 0.45; }
+  .dw .wtag { color: #fff; }
+
+  .dock { display: flex; gap: 16px; margin-top: 5px; }
+  .slot { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .slot span { font-size: 10px; font-weight: 500; color: #22262e; }
+  .dw .slot span { color: #eef1f7; }
+  .sm-sq { width: 52px; height: 52px; box-shadow: 0 4px 10px rgba(0,0,0,0.16); }
+
+  .peer {
+    width: 52px; height: 52px; border-radius: 22.5%; opacity: 0.62;
+    display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px;
+  }
+  .p-notion { background: #ffffff; color: #1a1a1a; border: 1.5px solid rgba(0,0,0,0.14); font-family: Georgia, serif; }
+  .p-linear { background: linear-gradient(135deg, #2b2f42, #181a24); }
+  .p-linear i { display: block; width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(135deg, #7e8ce0 50%, #4b55a8 50%); }
+  .p-books { background: linear-gradient(135deg, #ff9933, #ee6c1e); }
+  .p-books i { display: block; width: 24px; height: 18px; border-radius: 3px; background: rgba(255,255,255,0.88); }
+
+  .site-strip { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; align-items: center; }
+  .mini-nav {
+    height: 38px; border-radius: 10px; padding: 0 10px;
+    display: flex; align-items: center; gap: 7px; font-size: 11.5px;
+  }
+  .light-n { background: #ffffff; border: 1px solid #e6e8ee; color: #0084ff; }
+  .dark-n { background: #1c1d20; border: 1px solid #2b2d34; color: #4a9eff; }
+  .mini-nav b { font-family: ui-monospace, monospace; font-weight: 700; }
+  .xs-sq { width: 22px; height: 22px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+  .m-scales { display: flex; gap: 8px; align-items: center; padding-left: 2px; }
+  .s34 { width: 34px; height: 34px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+  .circ { border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+</style>
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>zvvnmod — Neo-02 精准进化：原汁原味现代竖柱 + 蒙古文肚子（гэдэс）与牙（шүд）</h1>
+      <p>完全保留 Neo-02 干净利落的现代几何竖柱语言，仅在竖脊上精准长出蒙古文书写系统最具辨识度的「圆肚子」与「斜牙」——不拼真字、极简高级、一眼蒙古语！</p>
+    </div>
+    <div class="meta">6 SURGICAL NEO-02 EVOLUTIONS · PURE SVG</div>
+  </header>
+  <main class="grid">
+    
+    <article class="card">
+      <div class="head">
+        <div class="title">Evo 01 / 双牙双腹 · 3-Column Neo-02（左牙 · 中左腹 · 右拱腹）</div>
+        <div class="desc">最均衡的 3 列 Neo-02 布局：左柱长出两颗同倾角斜牙，中柱长出一颗饱满左圆腹 + 暖琥珀底块，右柱长出一颗右拱腹——呼吸感极佳。</div>
+      </div>
+      <div class="row">
+        <div class="hero-col">
+          <div class="sq hero-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div>
+          <span class="cap">1024px · Pure SVG</span>
+        </div>
+        <div class="right-col">
+          <div class="wall lw">
+            <span class="wtag">iOS 浅色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="wall dw">
+            <span class="wtag">iOS 深色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="site-strip">
+            <div class="mini-nav light-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="mini-nav dark-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="m-scales">
+              <div class="sq s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div>
+              <div class="circ s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e1_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e1_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..346): Vertical spine + 2 crisp parallel left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 228 L 344 184 V 602 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 286 L 258 246 V 310 L 180 342 Z"/>
+  <path fill="#FFFFFF" d="M 166 424 L 258 384 V 448 L 180 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 702 L 344 658 V 796 L 254 840 Z"/>
+
+  <!-- Column 2 (Center, x=506..596): Vertical spine + 1 iconic left hollow belly (肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 506 228 L 596 184 V 666 L 506 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 508 348 C 368.08 348, 368.08 564, 508 564 Z M 508 408 C 444.64 408, 444.64 504, 508 504 Z"/>
+  <path fill="url(#e1_amb)" d="M 506 766 L 596 722 V 796 L 506 840 Z"/>
+
+  <!-- Column 3 (Right, x=678..768): Upper short bar + lower spine with 1 right belly (右拱) -->
+  <path fill="#FFFFFF" opacity="0.62" d="M 678 228 L 768 184 V 292 L 678 336 Z"/>
+  <path fill="#FFFFFF" d="M 678 392 L 768 348 V 796 L 678 840 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 766 462 C 892.72 462, 892.72 658, 766 658 Z M 766 516 C 821.44 516, 821.44 604, 766 604 Z"/>
+  </g>
+</svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="head">
+        <div class="title">Evo 02 / 四柱微雕 · 原版 4 列 Neo-02 最小改动版</div>
+        <div class="desc">几乎原封不动保留你最喜欢的 4 列 Neo-02 节奏，仅在左柱轻添双牙、三柱轻添一颗圆肚子，克制到极致，一眼仍是极简现代图标。</div>
+      </div>
+      <div class="row">
+        <div class="hero-col">
+          <div class="sq hero-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div>
+          <span class="cap">1024px · Pure SVG</span>
+        </div>
+        <div class="right-col">
+          <div class="wall lw">
+            <span class="wtag">iOS 浅色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="wall dw">
+            <span class="wtag">iOS 深色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="site-strip">
+            <div class="mini-nav light-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="mini-nav dark-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="m-scales">
+              <div class="sq s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div>
+              <div class="circ s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e2_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e2_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e2_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Bar 1 (x=222..304): neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 222 224 L 304 184 V 596 L 222 636 Z"/>
+  <path fill="#FFFFFF" d="M 146 286 L 226 250 V 306 L 160 334 Z"/>
+  <path fill="#FFFFFF" d="M 146 408 L 226 372 V 428 L 160 456 Z"/>
+  <path fill="#FFFFFF" opacity="0.55" d="M 222 692 L 304 652 V 800 L 222 840 Z"/>
+
+  <!-- Bar 2 (x=378..460): neo-02 top accent + clean lower bar -->
+  <path fill="#FFFFFF" opacity="0.68" d="M 378 224 L 460 184 V 304 L 378 344 Z"/>
+  <path fill="#FFFFFF" d="M 378 400 L 460 360 V 800 L 378 840 Z"/>
+
+  <!-- Bar 3 (x=594..676): neo-02 central spine + 1 iconic round left belly (肚子) + warm amber base! -->
+  <path fill="#FFFFFF" d="M 594 224 L 676 184 V 664 L 594 704 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 596 342 C 464.0 342, 464.0 546, 596 546 Z M 596 400 C 537.92 400, 537.92 488, 596 488 Z"/>
+  <path fill="url(#e2_amb)" d="M 594 760 L 676 720 V 800 L 594 840 Z"/>
+
+  <!-- Bar 4 (x=750..832): clean neo-02 right finishing column -->
+  <path fill="#FFFFFF" d="M 750 224 L 832 184 V 474 L 750 514 Z"/>
+  <path fill="#FFFFFF" opacity="0.58" d="M 750 570 L 832 530 V 704 L 750 744 Z"/>
+  </g>
+</svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="head">
+        <div class="title">Evo 03 / 双牙双肚 · Neo-02 竖脊 × 叠肚旗舰版（最推荐！）</div>
+        <div class="desc">左柱双牙（шүд）、中柱经典上下双圆肚（гэдэс × 2）配暖琥珀底块、右柱纯干净 Neo-02 竖柱收尾——现代极简与传统蒙文书写系统 100% 黄金平衡！</div>
+      </div>
+      <div class="row">
+        <div class="hero-col">
+          <div class="sq hero-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+          <span class="cap">1024px · Pure SVG</span>
+        </div>
+        <div class="right-col">
+          <div class="wall lw">
+            <span class="wtag">iOS 浅色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="wall dw">
+            <span class="wtag">iOS 深色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="site-strip">
+            <div class="mini-nav light-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="mini-nav dark-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="m-scales">
+              <div class="sq s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <div class="circ s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e3_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#FFFFFF" opacity="0.56" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e3_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#FFFFFF" opacity="0.56" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="head">
+        <div class="title">Evo 04 / 牙肚甩尾 · Neo-02 + 双牙 + 单肚 + 几何甩尾</div>
+        <div class="desc">中柱只留一颗大气的圆肚子，底部顺势劈出一刀 Neo-02 几何斜切甩尾（орхиц），右柱短竖 + 暖琥珀块收束，动势极强。</div>
+      </div>
+      <div class="row">
+        <div class="hero-col">
+          <div class="sq hero-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div>
+          <span class="cap">1024px · Pure SVG</span>
+        </div>
+        <div class="right-col">
+          <div class="wall lw">
+            <span class="wtag">iOS 浅色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="wall dw">
+            <span class="wtag">iOS 深色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="site-strip">
+            <div class="mini-nav light-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="mini-nav dark-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="m-scales">
+              <div class="sq s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div>
+              <div class="circ s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e4_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005EDB"/>
+    </linearGradient>
+    <linearGradient id="e4_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e4_bg)"/>
+
+  <g transform="translate(18, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 spine + 2 crisp left teeth (牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 586 L 254 628 Z"/>
+  <path fill="#FFFFFF" d="M 168 286 L 258 248 V 310 L 182 340 Z"/>
+  <path fill="#FFFFFF" d="M 168 426 L 258 388 V 450 L 182 480 Z"/>
+  <path fill="#FFFFFF" opacity="0.54" d="M 254 688 L 342 646 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=536..624): Neo-02 spine + 1 iconic left belly (肚子) + crisp neo-02 geometric rightward tail (甩尾)! -->
+  <path fill="#FFFFFF" d="M 536 222 L 624 180 V 650 L 536 692 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 538 328 C 398.08 328, 398.08 540, 538 540 Z M 538 386 C 474.64 386, 474.64 482, 538 482 Z"/>
+  <!-- Crisp geometric Mongolian `орхиц` diagonal tail sweeping down-right from spine base -->
+  <path d="M 536 692 L 624 650 L 824 756 L 776 838 L 536 710 Z" fill="#FFFFFF"/>
+
+  <!-- Column 3 (Right, x=724..812): Short neo-02 spine + warm amber `цэг` accent -->
+  <path fill="#FFFFFF" opacity="0.60" d="M 724 222 L 812 180 V 438 L 724 480 Z"/>
+  <path fill="url(#e4_amb)" d="M 724 540 L 812 498 V 576 L 724 618 Z"/>
+  </g>
+</svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="head">
+        <div class="title">Evo 05 / 炭黑旗舰 · Evo 03 夜览炭黑配色版</div>
+        <div class="desc">同款「双牙双肚」黄金骨架换上站内夜览磨砂炭黑底 + 纯白主脊 + 晴空蓝副块 + 暖琥珀，高级感直接对标 Linear / Raycast。</div>
+      </div>
+      <div class="row">
+        <div class="hero-col">
+          <div class="sq hero-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+          <span class="cap">1024px · Pure SVG</span>
+        </div>
+        <div class="right-col">
+          <div class="wall lw">
+            <span class="wtag">iOS 浅色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="wall dw">
+            <span class="wtag">iOS 深色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="site-strip">
+            <div class="mini-nav light-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="mini-nav dark-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="m-scales">
+              <div class="sq s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <div class="circ s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181D28"/>
+      <stop offset="100%" stop-color="#0D1017"/>
+    </linearGradient>
+    <linearGradient id="e5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFBE66"/>
+      <stop offset="100%" stop-color="#E68422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e5_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left, x=254..342): Neo-02 vertical spine + 2 crisp Mongolian oblique teeth (双牙) -->
+  <path fill="#FFFFFF" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="#FFFFFF" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="#FFFFFF" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#2F9BFF" opacity="0.92" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center, x=538..626): Neo-02 tall spine + 2 stacked iconic Mongolian bellies (双肚子) + warm amber base -->
+  <path fill="#FFFFFF" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="url(#e5_amb)" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right, x=724..812): Pure modern neo-02 vertical rhythm column -->
+  <path fill="#2F9BFF" opacity="0.92" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="#FFFFFF" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card">
+      <div class="head">
+        <div class="title">Evo 06 / 暖纸旗舰 · Evo 03 阅读纸面配色版</div>
+        <div class="desc">同款「双牙双肚」骨架换上站内暖米纸底 + 品牌蓝/深墨双色竖脊 + 暖琥珀点睛，放进纯白站内顶栏与浅色桌面毫无违和感。</div>
+      </div>
+      <div class="row">
+        <div class="hero-col">
+          <div class="sq hero-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+          <span class="cap">1024px · Pure SVG</span>
+        </div>
+        <div class="right-col">
+          <div class="wall lw">
+            <span class="wtag">iOS 浅色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="wall dw">
+            <span class="wtag">iOS 深色桌面同框</span>
+            <div class="dock">
+              <div class="slot"><div class="sq sm-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div><span>zvvnmod</span></div>
+              <div class="slot"><div class="peer p-notion">N</div><span>Notion</span></div>
+              <div class="slot"><div class="peer p-linear"><i></i></div><span>Linear</span></div>
+              <div class="slot"><div class="peer p-books"><i></i></div><span>图书</span></div>
+            </div>
+          </div>
+          <div class="site-strip">
+            <div class="mini-nav light-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="mini-nav dark-n">
+              <div class="sq xs-sq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <b>ZvvnMod</b>
+            </div>
+            <div class="m-scales">
+              <div class="sq s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+              <div class="circ s34"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="e6_bg" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="e6_blue" x1="200" y1="180" x2="820" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148BFF"/>
+      <stop offset="100%" stop-color="#005FD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#e6_bg)"/>
+
+  <g transform="translate(22, 0)">
+  <!-- Column 1 (Left): Brand Blue spine + 2 crisp teeth (双牙) -->
+  <path fill="url(#e6_blue)" d="M 254 222 L 342 180 V 604 L 254 646 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 282 L 258 244 V 306 L 180 336 Z"/>
+  <path fill="url(#e6_blue)" d="M 166 420 L 258 382 V 444 L 180 474 Z"/>
+  <path fill="#162236" opacity="0.22" d="M 254 704 L 342 662 V 802 L 254 844 Z"/>
+
+  <!-- Column 2 (Center): Deep Ink spine + 2 stacked iconic bellies (双肚子) + warm amber base -->
+  <path fill="#162236" d="M 538 222 L 626 180 V 668 L 538 710 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 252 C 410.64 252, 410.64 436, 540 436 Z M 540 306 C 484.56 306, 484.56 382, 540 382 Z"/>
+  <path fill="#162236" fill-rule="evenodd" d="M 540 466 C 410.64 466, 410.64 650, 540 650 Z M 540 520 C 484.56 520, 484.56 596, 540 596 Z"/>
+  <path fill="#E6882C" d="M 538 768 L 626 726 V 802 L 538 844 Z"/>
+
+  <!-- Column 3 (Right): Brand Blue neo-02 rhythm bar -->
+  <path fill="url(#e6_blue)" opacity="0.32" d="M 724 222 L 812 180 V 302 L 724 344 Z"/>
+  <path fill="url(#e6_blue)" d="M 724 402 L 812 360 V 728 L 724 770 Z"/>
+  </g>
+</svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+  </main>
+</body>
+</html>

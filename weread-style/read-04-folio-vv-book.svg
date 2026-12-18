@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bgR4" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3F6FB"/>
+    </linearGradient>
+    <linearGradient id="blueA" x1="180" y1="190" x2="512" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#289BFF"/>
+      <stop offset="100%" stop-color="#0074F0"/>
+    </linearGradient>
+    <linearGradient id="blueB" x1="512" y1="190" x2="844" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A7DF2"/>
+      <stop offset="100%" stop-color="#0055CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgR4)"/>
+
+  <!-- Sculptural Open-Book `vv` Emblem: two crisp folded pages forming twin V-valleys -->
+  <g>
+    <!-- Left Open Page (forms first V-fold with clean rounded architectural corners) -->
+    <path d="M 184 226 C 184 206, 200 192, 220 194 L 352 214 L 494 494 L 380 562 C 362 572, 340 564, 330 546 L 188 248 C 185 241, 184 233, 184 226 Z" fill="url(#blueA)"/>
+    <!-- Inner left rising page highlight -->
+    <path d="M 356 214 L 462 198 C 482 195, 498 210, 498 230 V 494 Z" fill="#8DC6FF"/>
+
+    <!-- Right Open Page (forms second V-fold symmetrically!) -->
+    <path d="M 840 226 C 840 206, 824 192, 804 194 L 672 214 L 530 494 L 644 562 C 662 572, 684 564, 694 546 L 836 248 C 839 241, 840 233, 840 226 Z" fill="url(#blueB)"/>
+    <!-- Inner right rising page highlight (warmer amber note-page peek!) -->
+    <path d="M 668 214 L 562 198 C 542 195, 526 210, 526 230 V 494 Z" fill="#F29B3E"/>
+  </g>
+
+  <!-- Crisp full `zvvnmod` bespoke wordmark below -->
+  <g transform="translate(133, 653.01) scale(1.67)" fill="#131924" fill-rule="evenodd">
+    <path d="M 0.6 40 H 47 V 51.16 L 17.86 87.6 H 47 V 100 H 0 V 88.84 L 29.14 52.4 H 0.6 Z"/><path d="M 52 40 H 66.69 L 80.5 100 H 68.9 Z"/><path d="M 104.5 40 H 119.19 L 133 100 H 121.4 Z"/><path d="M 163 40 L 176.8 40 V 50.5 C 180.4 40.8, 188.4 38.2, 196.9 38.2 C 209.5 38.2, 215 48.5, 215 63 V 100 H 200.6 V 63.5 C 200.6 54.6, 196.6 50.6, 190.96 50.6 C 182.9 50.6, 177.4 56.1, 177.4 63.5 V 100 H 163 Z"/>
+    <path d="M 86.33 40 H 99 L 83.48 93.83 L 77.85 69.39 Z" fill="#007AF5"/><path d="M 138.83 40 H 151.5 L 135.98 93.83 L 130.35 69.39 Z" fill="#007AF5"/>
+    <path d="M 226.5 40 L 240.3 40 V 50 C 243.4 40.6, 249.4 38.2, 255.09 38.2 C 272.62 38.2, 275.92 44.5, 275.92 51.2 C 278.72 40.6, 284.72 38.2, 290.41 38.2 C 307.12 38.2, 312.12 48.5, 312.12 62 V 100 H 297.72 V 62.5 C 297.72 54.4, 294.52 50.6, 287.77 50.6 C 280.42 50.6, 276.22 55.8, 276.22 62.5 V 100 H 262.4 V 62.5 C 262.4 54.4, 259.2 50.6, 252.45 50.6 C 245.1 50.6, 240.9 55.8, 240.9 62.5 V 100 H 226.5 Z"/>
+    <path d="M 353.12 38.2 C 369.97 38.2, 383.62 52.44, 383.62 70 C 383.62 87.56, 369.97 101.8, 353.12 101.8 C 336.28 101.8, 322.62 87.56, 322.62 70 C 322.62 52.44, 336.28 38.2, 353.12 38.2 Z M 353.12 50.6 C 344.23 50.6, 337.02 59.29, 337.02 70 C 337.02 80.71, 344.23 89.4, 353.12 89.4 C 362.02 89.4, 369.22 80.71, 369.22 70 C 369.22 59.29, 362.02 50.6, 353.12 50.6 Z"/>
+    <path d="M 438.22 12 L 452.62 12 V 100 H 438.72 V 91 C 435.02 101, 429.44 101.8, 420.44 101.8 C 402.62 101.8, 393.12 85, 393.12 70 C 393.12 55, 402.62 38.2, 420.44 38.2 C 429.44 38.2, 435.02 39, 438.22 49 Z M 423.49 50.6 C 412.32 50.6, 407.52 59, 407.52 70 C 407.52 81, 412.32 89.4, 423.49 89.4 C 434.62 89.4, 438.22 81, 438.22 70 C 438.22 59, 434.62 50.6, 423.49 50.6 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="v5_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#148DFF"/>
+      <stop offset="100%" stop-color="#005ED9"/>
+    </linearGradient>
+    <linearGradient id="v5_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC26B"/>
+      <stop offset="100%" stop-color="#E68320"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#v5_bg)"/>
+
+  <!-- Column 1 (Left): Spine + 3 rhythmic UP-LEFT Mongolian teeth (`шүд`) + short bottom segment -->
+  <g fill="#FFFFFF">
+    <path d="M 272 204 L 336 172 V 632 L 272 664 Z"/>
+    <!-- 3 crisp up-left reed teeth matching real Mongolian stroke angle! -->
+    <path d="M 164 252 L 278 202 V 264 L 184 306 Z"/>
+    <path d="M 164 368 L 278 318 V 380 L 184 422 Z"/>
+    <path d="M 164 484 L 278 434 V 496 L 184 538 Z"/>
+    <!-- Detached final tail sweeping down-right -->
+    <path d="M 206 726 L 284 690 L 424 764 L 392 824 Z" opacity="0.82"/>
+  </g>
+
+  <!-- Column 2 (Center): Spine + iconic RIGHTWARD Mongolian bow (`нум`) + lower sweeping `орхиц` -->
+  <g fill="#FFFFFF">
+    <path d="M 468 204 L 532 172 V 690 L 468 722 Z"/>
+    <!-- Rightward bow -->
+    <path d="M 526 276 H 558 C 632 276, 668 320, 668 378 C 668 436, 632 480, 558 480 H 526 V 420 H 554 C 594 420, 610 402, 610 378 C 610 354, 594 336, 554 336 H 526 Z"/>
+    <!-- Lower left tooth + sweeping right tail -->
+    <path d="M 384 568 L 474 528 V 586 L 402 618 Z" opacity="0.72"/>
+    <path d="M 484 734 L 548 702 L 704 786 L 672 846 Z"/>
+  </g>
+
+  <!-- Column 3 (Right): Poised vertical spine + warm-amber floating `цэг` crown & dot -->
+  <path d="M 756 204 L 820 172 V 526 L 756 558 Z" fill="#FFFFFF" opacity="0.56"/>
+  <path d="M 788 608 L 838 658 L 788 708 L 738 658 Z" fill="url(#v5_amb)"/>
+</svg>

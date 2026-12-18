@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bgR3" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F6FA"/>
+    </linearGradient>
+    <linearGradient id="coverR3" x1="278" y1="132" x2="838" y2="892" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1993FF"/>
+      <stop offset="100%" stop-color="#0069E5"/>
+    </linearGradient>
+    <linearGradient id="spineR3" x1="186" y1="132" x2="278" y2="892" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A76EB"/>
+      <stop offset="100%" stop-color="#0055C4"/>
+    </linearGradient>
+    <filter id="bookR3Drop" x="140" y="104" width="744" height="840" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#0056CC" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgR3)"/>
+
+  <g filter="url(#bookR3Drop)">
+    <!-- White paper block peeking subtly along right edge (depth cue!) -->
+    <rect x="216" y="156" width="636" height="712" rx="56" fill="#E3ECFA"/>
+    <!-- Main Blue Hardcover Book -->
+    <path d="M 244 132 H 782 C 813 132, 838 157, 838 188 V 836 C 838 867, 813 892, 782 892 H 244 C 212 892, 186 866, 186 834 V 190 C 186 158, 212 132, 244 132 Z" fill="url(#coverR3)"/>
+    <!-- Left Spine Band -->
+    <path d="M 244 132 H 278 V 892 H 244 C 212 892, 186 866, 186 834 V 190 C 186 158, 212 132, 244 132 Z" fill="url(#spineR3)"/>
+    <!-- Crisp tactile hinge groove -->
+    <rect x="278" y="132" width="4" height="760" fill="#003E99" opacity="0.24"/>
+    <rect x="282" y="132" width="3" height="760" fill="#FFFFFF" opacity="0.20"/>
+    <!-- Warm amber bookmark ribbon -->
+    <path d="M 692 132 H 760 V 248 L 726 222 L 692 248 Z" fill="#F29B3E"/>
+  </g>
+
+  <!-- Crisp pure-white Tamga-style `zvvn` / `mod` on the cover -->
+  <g fill="#FFFFFF" fill-rule="evenodd">
+    <g transform="translate(346.18, 242.78) scale(2.38)">
+      <path d="M 0 28 H 38 V 37.5 L 14.2 91.2 H 38 V 102 H 0 V 92.5 L 23.8 38.8 H 0 Z"/><path d="M 43 28 H 55.6 L 62.5 64.59 L 69.4 28 H 82 L 68.04 102 H 56.96 Z"/><path d="M 87.5 28 H 100.1 L 107 64.59 L 113.9 28 H 126.5 L 112.54 102 H 101.46 Z"/><path d="M 137 28 H 149.6 V 27.78 A 20.5 20.5 0 0 1 178 46.7 V 102 H 165.4 V 46.7 A 7.9 7.9 0 0 0 149.6 46.7 V 102 H 137 Z"/>
+    </g>
+    <g transform="translate(352.49, 499.82) scale(2.38)">
+      <path d="M 0 28 H 12.6 V 27.37 A 19.2 19.2 0 0 1 32.1 31.18 A 19.2 19.2 0 0 1 64.2 45.4 V 102 H 51.6 V 45.4 A 6.6 6.6 0 0 0 38.4 45.4 V 102 H 25.8 V 45.4 A 6.6 6.6 0 0 0 12.6 45.4 V 102 H 0 Z"/><path d="M 74.7 48.2 A 22 22 0 0 1 118.7 48.2 V 81.8 A 22 22 0 0 1 74.7 81.8 Z M 87.3 48.2 V 81.8 A 9.4 9.4 0 0 0 106.1 81.8 V 48.2 A 9.4 9.4 0 0 0 87.3 48.2 Z"/><path d="M 160.1 10.8 L 172.7 6 V 102 H 160.1 V 101.69 A 22 22 0 0 1 128.7 81.8 V 48.2 A 22 22 0 0 1 160.1 28.31 Z M 141.3 48.2 V 81.8 A 9.4 9.4 0 0 0 160.1 81.8 V 48.2 A 9.4 9.4 0 0 0 141.3 48.2 Z"/>
+    </g>
+  </g>
+</svg>

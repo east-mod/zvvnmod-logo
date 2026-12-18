@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bgR2" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1993FF"/>
+      <stop offset="100%" stop-color="#0066E6"/>
+    </linearGradient>
+    <linearGradient id="paperR2" x1="166" y1="136" x2="858" y2="888" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7F2E7"/>
+    </linearGradient>
+    <filter id="pageDrop" x="120" y="100" width="784" height="844" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#003B99" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgR2)"/>
+
+  <!-- Tactile Reading & Note Page Card with soft dog-ear page turn at bottom-right -->
+  <g filter="url(#pageDrop)">
+    <path d="M 238 136 H 786 C 826 136, 858 168, 858 208 V 740 L 710 888 H 238 C 198 888, 166 856, 166 816 V 208 C 166 168, 198 136, 238 136 Z" fill="url(#paperR2)"/>
+    <!-- Crisp page-turn curl triangle at bottom-right -->
+    <path d="M 858 740 L 710 888 V 786 C 710 760, 730 740, 756 740 Z" fill="#DDE6F5"/>
+    <!-- Subtle shadow edge under curled corner -->
+    <path d="M 710 888 L 710 786 C 710 760, 730 740, 756 740 L 858 740" stroke="#0052BF" stroke-width="2" opacity="0.10"/>
+  </g>
+
+  <!-- Signature zvvnmod Reading-Note Vertical Amber Highlight Bar (matches site --note-accent-bar!) -->
+  <rect x="228" y="238" width="22" height="548" rx="11" fill="#E58D32"/>
+
+  <!-- Bespoke Vertical-Scroll `zvvn` / `mod` printed on the page in deep ink blue-black -->
+  <g fill="#12233D" fill-rule="evenodd">
+    <g transform="translate(323.28, 216.88) scale(2.48)">
+      <path d="M 0 28 H 38 V 37.5 L 14.2 91.2 H 38 V 102 H 0 V 92.5 L 23.8 38.8 H 0 Z"/><path d="M 43 28 H 55.6 L 62.5 64.59 L 69.4 28 H 82 L 68.04 102 H 56.96 Z"/><path d="M 87.5 28 H 100.1 L 107 64.59 L 113.9 28 H 126.5 L 112.54 102 H 101.46 Z"/><path d="M 137 28 H 149.6 V 27.78 A 20.5 20.5 0 0 1 178 46.7 V 102 H 165.4 V 46.7 A 7.9 7.9 0 0 0 149.6 46.7 V 102 H 137 Z"/>
+    </g>
+    <g transform="translate(329.85, 484.72) scale(2.48)">
+      <path d="M 0 28 H 12.6 V 27.37 A 19.2 19.2 0 0 1 32.1 31.18 A 19.2 19.2 0 0 1 64.2 45.4 V 102 H 51.6 V 45.4 A 6.6 6.6 0 0 0 38.4 45.4 V 102 H 25.8 V 45.4 A 6.6 6.6 0 0 0 12.6 45.4 V 102 H 0 Z"/><path d="M 74.7 48.2 A 22 22 0 0 1 118.7 48.2 V 81.8 A 22 22 0 0 1 74.7 81.8 Z M 87.3 48.2 V 81.8 A 9.4 9.4 0 0 0 106.1 81.8 V 48.2 A 9.4 9.4 0 0 0 87.3 48.2 Z"/><path d="M 160.1 10.8 L 172.7 6 V 102 H 160.1 V 101.69 A 22 22 0 0 1 128.7 81.8 V 48.2 A 22 22 0 0 1 160.1 28.31 Z M 141.3 48.2 V 81.8 A 9.4 9.4 0 0 0 160.1 81.8 V 48.2 A 9.4 9.4 0 0 0 141.3 48.2 Z"/>
+    </g>
+  </g>
+</svg>

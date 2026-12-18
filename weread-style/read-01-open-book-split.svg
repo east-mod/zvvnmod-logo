@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bgR1" x1="0" y1="0" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F6FC"/>
+    </linearGradient>
+    <linearGradient id="leftPg" x1="128" y1="220" x2="512" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E94FF"/>
+      <stop offset="100%" stop-color="#0070EC"/>
+    </linearGradient>
+    <linearGradient id="rightPg" x1="512" y1="220" x2="896" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A7EF5"/>
+      <stop offset="100%" stop-color="#005CD6"/>
+    </linearGradient>
+    <linearGradient id="spineShadow" x1="476" y1="0" x2="512" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003E99" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#003580" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="bookDrop" x="80" y="180" width="864" height="690" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#0055CC" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgR1)"/>
+
+  <!-- Subtle stacked paper deck behind book bottom -->
+  <path d="M 134 794 C 240 778, 396 782, 512 824 C 628 782, 784 778, 890 794 V 814 C 784 798, 628 804, 512 846 C 396 804, 240 798, 134 814 Z" fill="#C9DCF7"/>
+
+  <g filter="url(#bookDrop)">
+    <!-- Left Open Page -->
+    <path d="M 166 232 C 266 226, 412 238, 512 282 V 812 C 412 768, 266 756, 166 762 C 138 764, 122 746, 122 720 V 274 C 122 248, 138 234, 166 232 Z" fill="url(#leftPg)"/>
+    <!-- Right Open Page -->
+    <path d="M 858 232 C 758 226, 612 238, 512 282 V 812 C 612 768, 758 756, 858 762 C 886 764, 902 746, 902 720 V 274 C 902 248, 886 234, 858 232 Z" fill="url(#rightPg)"/>
+    <!-- Subtle inner gutter crease -->
+    <path d="M 476 266 L 512 282 V 812 L 476 796 Z" fill="url(#spineShadow)"/>
+    <line x1="512" y1="282" x2="512" y2="812" stroke="#FFFFFF" stroke-width="4" opacity="0.22"/>
+    <!-- Warm amber reading-note bookmark ribbon on top-right page (site note accent #d9822b!) -->
+    <path d="M 738 231 L 814 231 V 342 L 776 314 L 738 342 Z" fill="#F09A3E"/>
+  </g>
+
+  <!-- Left Page: crisp white `zvvn` | Right Page: crisp white `mod` -->
+  <g fill="#FFFFFF" fill-rule="evenodd">
+    <g transform="translate(178.94, 427.9) scale(1.54)">
+      <path d="M 0 28 H 38 V 37.86 L 14.2 90.8 H 38 V 102 H 0 V 92.14 L 23.8 39.2 H 0 Z"/><path d="M 43 28 H 56 L 62.5 62.91 L 69 28 H 82 L 68.22 102 H 56.78 Z"/><path d="M 87.5 28 H 100.5 L 107 62.91 L 113.5 28 H 126.5 L 112.72 102 H 101.28 Z"/><path d="M 137 28 H 150 V 27.62 A 20.5 20.5 0 0 1 178 46.7 V 102 H 165 V 46.7 A 7.5 7.5 0 0 0 150 46.7 V 102 H 137 Z"/>
+    </g>
+    <g transform="translate(575.33, 427.9) scale(1.54)">
+      <path d="M 0 28 H 13 V 27.23 A 19.2 19.2 0 0 1 31.9 31 A 19.2 19.2 0 0 1 63.8 45.4 V 102 H 50.8 V 45.4 A 6.2 6.2 0 0 0 38.4 45.4 V 102 H 25.4 V 45.4 A 6.2 6.2 0 0 0 13 45.4 V 102 H 0 Z"/><path d="M 74.3 48.2 A 22 22 0 0 1 118.3 48.2 V 81.8 A 22 22 0 0 1 74.3 81.8 Z M 87.3 48.2 V 81.8 A 9 9 0 0 0 105.3 81.8 V 48.2 A 9 9 0 0 0 87.3 48.2 Z"/><path d="M 159.3 10.8 L 172.3 6 V 102 H 159.3 V 101.87 A 22 22 0 0 1 128.3 81.8 V 48.2 A 22 22 0 0 1 159.3 28.13 Z M 141.3 48.2 V 81.8 A 9 9 0 0 0 159.3 81.8 V 48.2 A 9 9 0 0 0 141.3 48.2 Z"/>
+    </g>
+  </g>
+</svg>

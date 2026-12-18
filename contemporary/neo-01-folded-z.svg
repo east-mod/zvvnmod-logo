@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="n1_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171B24"/>
+      <stop offset="100%" stop-color="#0D1016"/>
+    </linearGradient>
+    <linearGradient id="n1_top" x1="210" y1="220" x2="810" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCE6F5"/>
+    </linearGradient>
+    <linearGradient id="n1_diag" x1="780" y1="240" x2="240" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38A3FF"/>
+      <stop offset="55%" stop-color="#0A7EF5"/>
+      <stop offset="100%" stop-color="#005AD1"/>
+    </linearGradient>
+    <linearGradient id="n1_bot" x1="210" y1="670" x2="814" y2="804" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF3FA"/>
+      <stop offset="100%" stop-color="#CFDCEB"/>
+    </linearGradient>
+    <linearGradient id="n1_amber" x1="650" y1="540" x2="810" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7A74B"/>
+      <stop offset="100%" stop-color="#DC7D24"/>
+    </linearGradient>
+    <filter id="n1_sh" x="150" y="170" width="724" height="710" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#n1_bg)"/>
+  <!-- Subtle tactile matte architectural grid sheen -->
+  <circle cx="512" cy="180" r="560" fill="#2A6EFF" opacity="0.07"/>
+
+  <g filter="url(#n1_sh)">
+    <!-- Subtle warm amber note/bookmark tab peeking from behind lower-right fold -->
+    <path d="M 656 592 H 782 C 800 592, 814 606, 814 624 V 698 H 656 Z" fill="url(#n1_amber)"/>
+
+    <!-- Top horizontal page plane of `Z` -->
+    <path d="M 246 218 H 768 C 796 218, 814 236, 814 264 V 334 C 814 352, 800 366, 782 366 H 246 C 224 366, 210 350, 210 328 V 254 C 210 234, 226 218, 246 218 Z" fill="url(#n1_top)"/>
+
+    <!-- Bottom horizontal page plane of `Z` -->
+    <path d="M 242 658 H 778 C 798 658, 814 674, 814 694 V 770 C 814 790, 798 806, 778 806 H 256 C 228 806, 210 788, 210 760 V 690 C 210 672, 224 658, 242 658 Z" fill="url(#n1_bot)"/>
+
+    <!-- Tactile crease shadows strictly beneath the blue diagonal fold -->
+    <path d="M 618 238 L 768 238 L 620 366 L 516 366 Z" fill="#0B1930" opacity="0.14"/>
+    <path d="M 404 658 L 508 658 L 360 786 L 222 786 Z" fill="#0B1930" opacity="0.14"/>
+
+    <!-- Diagonal luminous turning-page ribbon connecting top-right to bottom-left -->
+    <path d="M 654 218 H 768 C 804 218, 824 256, 802 288 L 406 786 C 392 800, 376 806, 356 806 H 256 C 220 806, 200 768, 222 736 L 618 238 C 628 225, 640 218, 654 218 Z" fill="url(#n1_diag)"/>
+
+    <!-- Crisp 2px specular paper-edge highlight along turning fold -->
+    <path d="M 642 232 L 244 734" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.34"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="v3_bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1791FF"/>
+      <stop offset="100%" stop-color="#005FD8"/>
+    </linearGradient>
+    <linearGradient id="v3_amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC26C"/>
+      <stop offset="100%" stop-color="#E68320"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#v3_bg)"/>
+  <g fill="#FFFFFF">
+    <g transform="translate(342, 144) scale(1.08)">
+      <!-- Vertical Spine (нуруу) from top crown down into bow & lower tooth -->
+      <path d="M 122 18 L 184 0 V 214 H 122 Z"/>
+      <!-- Top `ᠵ` crown horn (slanted up-left entry into spine top) -->
+      <path d="M 18 74 L 184 0 V 66 L 38 130 Z"/>
+      <!-- `ᠡ` crisp left-facing tooth (parallel Mongolian reed angle!) -->
+      <path d="M 24 196 L 146 144 V 208 L 44 252 Z"/>
+      <!-- Iconic `ᠭ` RIGHTWARD curved bow (нум): sweeps smoothly right out to x=292 and returns cleanly to spine! -->
+      <path d="M 122 198 H 184 C 266 198, 304 242, 304 304 C 304 366, 266 410, 184 410 H 122 V 348 H 182 C 224 348, 242 330, 242 304 C 242 278, 224 260, 182 260 H 122 Z"/>
+      <!-- Lower spine & `ᠦ` left tooth -->
+      <path d="M 122 348 H 184 V 490 H 122 Z"/>
+      <path d="M 28 456 L 148 404 V 468 L 48 512 Z"/>
+      <!-- Dramatic authentic `ᠨ` final tail: sweeps cleanly from spine down-left then slashes boldly down-right! -->
+      <path d="M 184 472 L 106 534 L 298 630 L 254 684 L 26 566 C 14 559, 12 542, 22 532 L 122 446 Z"/>
+    </g>
+  </g>
+  <!-- Crisp warm-amber Mongolian `цэг` diamond poised cleanly to the left of the lower tail -->
+  <path d="M 304 510 L 350 556 L 304 602 L 258 556 Z" fill="url(#v3_amb)"/>
+</svg>
